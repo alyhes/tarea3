@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Meal Generator | Discover Culinary Delights</title>
+    <!-- Use Outfit font for a modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Main styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Floating shapes for background decoration -->
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+
+        <header class="app-header">
+            <h1><i class="fa-solid fa-utensils"></i> Random Meal Generator</h1>
+            <p>Feeling hungry? Discover amazing new recipes from all over the world with just a single click. Bon appétit!</p>
+            <button id="generate-btn" class="primary-btn pulse">
+                <i class="fa-solid fa-dice"></i> Fetch Random Meal
+            </button>
+        </header>
+
+        <!-- Loading Spinner -->
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Brewing a delicious recommendation...</p>
+        </div>
+
+        <!-- Recipe Content Container -->
+        <main id="meal-container" class="meal-container hidden">
+            <!-- Dynamically populated from JS -->
+        </main>
+    </div>
+
+    <!-- Application Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
